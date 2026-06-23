@@ -1,0 +1,39 @@
+{
+  "name": "df-multiplay",
+  "version": "1.0.0",
+  "description": "Multiplayer Dwarf Fortress - Play together on two PCs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start:host": "node dist/host/index.js",
+    "start:client": "node dist/client/index.js",
+    "start:signaling": "node dist/signaling/index.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "dev:host": "ts-node src/host/index.ts",
+    "dev:client": "ts-node src/client/index.ts",
+    "dev:signaling": "ts-node src/signaling/index.ts"
+  },
+  "keywords": [
+    "dwarf-fortress",
+    "multiplayer",
+    "webrtc",
+    "game-streaming"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.0.0",
+    "@types/simple-peer": "^9.11.5",
+    "@types/ws": "^8.5.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "simple-peer": "^9.11.1",
+    "ws": "^8.14.0"
+  }
+}
